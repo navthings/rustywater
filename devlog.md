@@ -19,3 +19,5 @@ hmm i might try using my pygame bob simulation code thing to see if that works
 
 wow look i think its good
 
+thats my devlog done for this lesson wow
+
